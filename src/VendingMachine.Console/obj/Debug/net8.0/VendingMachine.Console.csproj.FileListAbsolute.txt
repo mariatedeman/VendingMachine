@@ -1,0 +1,15 @@
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/bin/Debug/net8.0/VendingMachine.Console
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/bin/Debug/net8.0/VendingMachine.Console.deps.json
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/bin/Debug/net8.0/VendingMachine.Console.runtimeconfig.json
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/bin/Debug/net8.0/VendingMachine.Console.dll
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/bin/Debug/net8.0/VendingMachine.Console.pdb
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/obj/Debug/net8.0/VendingMachine.Console.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/obj/Debug/net8.0/VendingMachine.Console.AssemblyInfoInputs.cache
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/obj/Debug/net8.0/VendingMachine.Console.AssemblyInfo.cs
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/obj/Debug/net8.0/VendingMachine.Console.csproj.CoreCompileInputs.cache
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/obj/Debug/net8.0/VendingMachine.Console.sourcelink.json
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/obj/Debug/net8.0/VendingMachine.Console.dll
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/obj/Debug/net8.0/refint/VendingMachine.Console.dll
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/obj/Debug/net8.0/VendingMachine.Console.pdb
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/obj/Debug/net8.0/VendingMachine.Console.genruntimeconfig.cache
+/Users/mariatedeman/WU25/C#/VendingMachine/src/VendingMachine.Console/obj/Debug/net8.0/ref/VendingMachine.Console.dll
