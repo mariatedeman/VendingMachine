@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "OtHi5NRfvgE=",
+  "success": true,
+  "projectFilePath": "/Users/mariatedeman/WU25/C#/VendingMachine/src/VendinMachine.Console/VendinMachine.Console.csproj",
+  "expectedPackageFiles": [
+    "/Users/mariatedeman/.nuget/packages/microsoft.netcore.app.ref/8.0.22/microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "/Users/mariatedeman/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.22/microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512",
+    "/Users/mariatedeman/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.22/microsoft.netcore.app.host.osx-arm64.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
