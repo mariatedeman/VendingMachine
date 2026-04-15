@@ -1,36 +1,21 @@
+using System.Reflection.PortableExecutable;
+    
 namespace VendingMachine.Console;
 
 public class User
 {
-    public decimal Wallet { get; set; }
-    public List<Product> Inventory { get; set; } = new List<Product>();
+    public Bank MyBank { get; set; } = new Bank();
+    public Inventory MyInventory { get; set; } = new Inventory();
 
-    
-    // SHOW LIST OF INVENTORY
     public void ShowInventory()
     {
-        System.Console.WriteLine(">> YOUR INVENTORY <<");
-
-        if (Inventory.Count == 0)
-        {
-            System.Console.WriteLine("No products found.");
-        }
-        else
-        {
-            foreach (var product in Inventory)
-            {
-                System.Console.WriteLine($"- {product.Name}");
-            }
-        }
-        
-        System.Console.WriteLine($"You have ${Wallet} left.");
+        MyInventory.Display();
     }
-
     
-    // ADD PRODUCT TO INVENTORY
+    // Pay to bank
     public void MakePurchase(Product product)
     {
-        Wallet -= product.Price;
-        Inventory.Add(product);
+        MyBank.Withdraw(product.Price);
     }
 }
+    
